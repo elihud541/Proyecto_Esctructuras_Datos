@@ -91,7 +91,7 @@ Al escanear un directorio con carpetas anidadas (`Prueba_Video`, `subcarpeta_1` 
 
 ---
 
-## 6. `backend.py` explicado por bloques
+## 6. `backend.py` 
 
 Este archivo contiene toda la lógica de datos y algoritmos de deduplicación. No incluye código de interfaz gráfica.
 
@@ -163,7 +163,7 @@ Este archivo contiene toda la lógica de datos y algoritmos de deduplicación. N
 
 ---
 
-## 7. `frontend.py` explicado por bloques
+## 7. `frontend.py` 
 
 Este archivo construye la ventana gráfica y conecta las acciones del usuario con `backend.py`.
 
