@@ -1,4 +1,4 @@
-<img width="437" height="359" alt="image" src="https://github.com/user-attachments/assets/4b6314b2-bb27-4749-a639-556ef459e5e7" /># Proyecto_Esctructuras_Datos
+
 
 # Sistema de Detección de Archivos Duplicados por Contenido
 
