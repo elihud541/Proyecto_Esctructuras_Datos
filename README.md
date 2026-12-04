@@ -1,4 +1,4 @@
-# Proyecto_Esctructuras_Datos
+<img width="437" height="359" alt="image" src="https://github.com/user-attachments/assets/4b6314b2-bb27-4749-a639-556ef459e5e7" /># Proyecto_Esctructuras_Datos
 
 # Sistema de Detección de Archivos Duplicados por Contenido
 
@@ -50,7 +50,7 @@ No requiere instalar librerías externas; funciona únicamente con la biblioteca
 4. Revisa los duplicados en la tabla, exporta el reporte con **Exportar CSV** o consulta fallos de lectura en **Ver Errores**.
 
 ---
-
+```
 ## 3. Lógica de deduplicación y caso de prueba
 
 Para no calcular un hash criptográfico pesado sobre todo el directorio, el sistema filtra los archivos en 3 etapas:
