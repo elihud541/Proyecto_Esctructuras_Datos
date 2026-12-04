@@ -40,7 +40,7 @@ Detector-Duplicados/
 ├── frontend.py       ← Interfaz gráfica de usuario (Tkinter) y manejo de hilos (threading)
 └── README.md         ← Documentación técnica del repositorio
 
-
+```
 ### Requisitos y uso
 No requiere instalar librerías externas; funciona únicamente con la biblioteca estándar de **Python 3.10+** (`os`, `csv`, `hashlib`, `datetime`, `threading`, `tkinter`).
 
